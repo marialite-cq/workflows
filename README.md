@@ -1,10 +1,10 @@
-# ⚡ N8N Workflow Collection & Documentation
+# incredible N8N Workflow Collection & Documentation
 
-A professionally organized collection of **2,053 n8n workflows** with a lightning-fast documentation system that provides instant search, analysis, and browsing capabilities.
+A professionally organized collection of **2,000+ n8n workflows** with a lightning-fast documentation system that provides instant search, analysis, and browsing capabilities.
 
-## 🚀 **NEW: High-Performance Documentation System**
+## *: High-Performance Documentation System**
 
-**Experience 100x performance improvement over traditional documentation!**
+**Experi*ence 100x performance improvement over traditional documentation!**
 
 ### Quick Start - Fast Documentation System
 ```bash
@@ -458,3 +458,4 @@ This comprehensive collection includes workflows from:
 ---
 
 [中文](./README_ZH.md)
+
